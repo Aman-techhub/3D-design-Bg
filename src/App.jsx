@@ -67,8 +67,8 @@ function App() {
             <div className="left"></div>
             <div className="right">
               <p>
-                Dogstudio is a multidisciplinary <br />
-                creative studio at the intersection <br />
+                Hey! this is Aman Chauhan, <br />
+                Welcome to my Creative Studio <br />
                 of art, design and technology.
               </p>
             </div>
@@ -81,32 +81,32 @@ function App() {
         <section id='section-2' >
           <div className="titles">
             <div img-title="tomorrowland" className="title">
-              <small>2020 - ONGOING</small>
-              <h1>Tomorrowland</h1>
+              <small>2025 - ONGOING</small>
+              <h1>College Life</h1>
             </div>
             <div img-title="navy-pier" className="title">
-              <small>2020 - ONGOING</small>
-              <h1> Navy Pier</h1>
+              <small>2025 - ONGOING</small>
+              <h1>Learning Journey</h1>
             </div>
             <div img-title="msi-chicago" className="title">
-              <small>2020 - ONGOING</small>
-              <h1>  MSI Chicago</h1>
+              <small>2024 - ONGOING</small>
+              <h1> My SSB</h1>
             </div>
             <div img-title="phone" className="title">
-              <small>2020 - ONGOING</small>
-              <h1>This Was Louise’s Phone</h1>
+              <small>2024 - ONGOING</small>
+              <h1>My School Life</h1>
             </div>
             <div img-title="kikk" className="title">
-              <small>2020 - ONGOING</small>
-              <h1>KIKK Festival 2018</h1>
+              <small>2020-24 - ONGOING</small>
+              <h1>Achievements</h1>
             </div>
             <div img-title="kennedy" className="title">
-              <small>2020 - ONGOING</small>
-              <h1>The Kennedy Center</h1>
+              <small>2025 - ONGOING</small>
+              <h1>My skills</h1>
             </div>
             <div img-title="opera" className="title">
-              <small>2020 - ONGOING</small>
-              <h1>Royal Opera Of Wallonia</h1>
+              <small>Want to know </small>
+              <h1>About Me</h1>
             </div>
           </div>
 
